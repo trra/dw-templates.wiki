@@ -11,6 +11,10 @@ Allows dynamically generate different SQL procedures based on user input paramet
 - stored procedure name
 - etc.
 
+## Extension Settings
+
+Please check the extension documentation here [Extension Settings](Extension-Settings)
+
 ## Available code templates
 
 Extension ships with default free templates.
