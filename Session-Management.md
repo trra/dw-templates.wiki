@@ -18,6 +18,14 @@ EXEC [stage].[spCustomer] @sessionNo = 'adminSession', @packageName = 'ETL'
 * weekly
 * custom (admin session)
 
+## Session statuses
+
+* Waiting
+* Ready
+* Running
+* Failed
+* Susseeded
+
 ## Methods
 
 * checkSessionStatus
