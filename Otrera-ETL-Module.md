@@ -1,5 +1,4 @@
-Ships with Pro version.
-Extends ETL Code Pack templates with the following components
+Pack of ETL components. Extends [ETL Code Pack](ETL-Code-Pack) extension templates with the following features
 
 - [Session Management](Session-Management)
 
