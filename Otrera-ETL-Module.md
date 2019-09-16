@@ -1,4 +1,4 @@
-Pack of ETL components. Extends [ETL Code Pack](ETL-Code-Pack) extension templates with the following features
+Pack of ETL components. Extends Azure Data Studio [ETL Code Pack](ETL-Code-Pack) extension templates with the following features
 
 - [Session Management](Session-Management)
 
