@@ -15,7 +15,7 @@ Unit Test Module contains integrated and automated data flow testing components.
 
 
 ```sql
-//sample tests
+-- sample tests
 SELECT 
   @checkTotalQuantity = test.assertEqualsInt('checkTotalQuantity (source row quantity = destination)', expectCount, actualCount)
   @checkQuantityKey = test.assertEqualsInt('checkQuantityKey (destination dimKey = 1)', 1, actualCountKey),
