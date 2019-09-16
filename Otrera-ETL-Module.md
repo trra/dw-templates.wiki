@@ -6,7 +6,7 @@ Extends ETL Code Pack templates with the following components
   - perform daily, weekly, custom ETL batch loads
   - each ETL session executes independently from the other ETL sessions
 
-- Dependencies Management
+- [Dependency Management](Dependency-Management)
 
   - define cross dependencies between ETL pipeline objects
   - allow to skip the step if object has already been loaded
