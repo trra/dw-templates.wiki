@@ -24,7 +24,7 @@ EXEC [stage].[spCustomer] @sessionNo = 'adminSession', @packageName = 'ETL'
 * Ready
 * Running
 * Failed
-* Susseeded
+* Succeeded
 
 ## Methods
 
