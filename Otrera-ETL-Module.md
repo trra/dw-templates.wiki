@@ -11,7 +11,7 @@ Extends ETL Code Pack templates with the following components
   - define cross dependencies between ETL pipeline objects
   - allow to skip the step if object has already been loaded
 
-- Unit Tests - integrated and automated data flow testing.
+- [Unit Tests](Unit-Tests) - integrated and automated data flow testing.
 
   - special unit tests for slowly-changing dimensions (SCD Type 1/2)
   - estimate rows count for each object data inserts
