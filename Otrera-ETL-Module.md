@@ -1,7 +1,7 @@
 Ships with Pro version.
 Extends ETL Code Pack templates with the following components
 
-- Session Management
+- [Session Management](Session-Management)
 
   - perform daily, weekly, custom ETL batch loads
   - each ETL session executes independently from the other ETL sessions
