@@ -47,7 +47,7 @@ please send your request to otrera.nz@gmail.com the Pro version.
 | - Set Deletion Flag (if record's been deleted from source) |          Free          |         Free         |
 | - Integrate with Otrera ETL Module components              |          Pro           |         Pro          |
 |                                                            |                        |                      |
-| _[Otrera ETL Module](../Otrera-ETL-Module)_                                        |          Pro           |         Pro          |
+| [Otrera ETL Module](Otrera-ETL-Module)                     |          Pro           |         Pro          |
 | _Custom User defined templates_                            |          Pro           |         Pro          |
 |                                                            |                        |                      |
 
