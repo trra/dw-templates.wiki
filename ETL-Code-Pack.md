@@ -9,8 +9,6 @@ Allows dynamically generate different SQL procedures based on user input paramet
 - stored procedure name
 - etc.
 
-![Demo](images/etl-code-pack-demo.gif)
-
 ## Available code templates
 
 Extension ships with free templates.
