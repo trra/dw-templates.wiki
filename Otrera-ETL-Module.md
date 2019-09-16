@@ -17,6 +17,6 @@ Extends ETL Code Pack templates with the following components
   - estimate rows count for each object data inserts
   - data integrity and quality checks across all ETL processes
 
-- Logging
+- [Logging](Logging)
 
   - track and maintain ETL data flow activities
