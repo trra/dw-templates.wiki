@@ -20,6 +20,7 @@ EXEC [stage].[spCustomer] @sessionNo = 'adminSession', @packageName = 'ETL'
 
 ## Methods
 
+* checkSessionStatus
 * getSession
 * getSessionStatus
 * newSession
